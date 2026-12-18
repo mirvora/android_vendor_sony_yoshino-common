@@ -248,6 +248,16 @@ PRODUCT_PACKAGES += \
     qcrilmsgtunnel \
     com.fingerprints.extension \
     com.qti.snapdragon.sdk.display \
+    SemcCameraUI \
+    CameraCommon \
+    ArtFilterCamera \
+    CameraPanorama \
+    SoundPhotoCamera \
+    TimeShiftCamera \
+    CameraAddonPermission \
+    CameraCommonPermission \
+    CameraExtensionPermission \
+    com.sonymobile.camera.addon_impl \
     com.sonymobile.miscta_impl \
     tcmclient \
     com.qti.dpmframework \
